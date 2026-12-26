@@ -1,5 +1,4 @@
-# TrustShield
-### Behavior Drift-Based Explainable Trust Assessment for Adaptive Cyber Threat Intelligence
+# Behavior Drift-Based Explainable Trust Assessment for Adaptive Cyber Threat Intelligence
 
 A working Chrome/Chromium Manifest V3 extension that scores the
 trustworthiness of any website you browse (0–100), explains every point of
