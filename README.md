@@ -1,57 +1,90 @@
 # Behavior Drift-Based Explainable Trust Assessment for Adaptive Cyber Threat Intelligence
 
-## Project Overview
+## Small Description
 
-This project aims to develop a browser-based behavioral monitoring system that evaluates webpage trustworthiness using observable browser activities and explainable trust assessment.
+A browser-based security extension that monitors webpage behaviour, identifies potentially suspicious activities, and provides explainable trust assessments to help users understand possible cyber threats while browsing.
 
-The system monitors selected webpage behaviors, identifies potentially suspicious activities, and provides understandable explanations to help users assess webpage trust.
+## About
 
-## Objectives
+**Behavior Drift-Based Explainable Trust Assessment for Adaptive Cyber Threat Intelligence** is a project designed to improve browser security through webpage behaviour monitoring and explainable trust assessment.
 
-- Monitor selected webpage and browser behaviors.
-- Identify potentially suspicious behavioral indicators.
-- Evaluate trust using accumulated behavioral evidence.
-- Provide explainable feedback through a browser extension dashboard.
-- Support adaptive cyber threat intelligence through behavior-based assessment.
+Traditional security approaches may not always provide users with clear explanations about suspicious webpage activities. This project addresses this challenge by monitoring selected webpage behaviours, such as hidden iframe creation, suspicious overlays, unexpected pop-ups, clipboard access attempts, and DOM modifications.
 
-## Behavioral Indicators
+The collected behavioural evidence is analysed using predefined rules to assess webpage trust. The extension provides human-readable explanations through its dashboard, helping users understand the reasons behind the assessment.
 
-The prototype considers indicators such as:
+## Features
 
-- Hidden iframe creation.
-- Suspicious overlays.
-- Clipboard access attempts.
-- Unexpected pop-ups.
-- DOM modifications.
+- Monitors selected webpage activities.
+- Identifies potentially suspicious behavioural indicators.
+- Uses rule-based behavioural analysis.
+- Updates trust assessment based on accumulated evidence.
+- Provides human-readable explanations.
+- Supports browser-level security awareness.
+- Designed to support adaptive cyber threat intelligence.
 
-Individual indicators may also occur during legitimate webpage activity. Therefore, the system considers behavioral context rather than treating every event as malicious.
+## Requirements
 
-## Proposed System
+- **Operating System:** Windows 10/11 or Linux.
+- **Browser:** Google Chrome or a compatible Chromium-based browser.
+- **Programming Language:** JavaScript.
+- **Frontend Technologies:** HTML and CSS.
+- **Browser Integration:** Browser Extension APIs.
+- **Development Environment:** Visual Studio Code.
+- **Version Control:** Git and GitHub.
+- **Additional Requirements:** A compatible browser for loading and testing the extension.
 
-The proposed system consists of:
+*Note: Update this list according to the technologies and dependencies actually used in your implementation.*
 
-1. Browser behavior monitoring.
-2. Behavioral event collection.
-3. Rule-based behavior analysis.
-4. Trust score assessment.
-5. Explainable results displayed through an extension dashboard.
+## System Architecture
 
-## Project Team
+The system follows a behaviour-monitoring and trust-assessment workflow:
 
-- **Team Number:** TEAMNO085
-- **Team Member:** Mohamed Zabir Khan A
-- **Mentor:** Dr. R. Ramyadevi
-- **Department:** Artificial Intelligence and Data Science
-- **Institution:** Saveetha Engineering College, Chennai, India
+1. User visits a webpage.
+2. Browser extension monitors selected webpage activities.
+3. Behavioural events are collected.
+4. Predefined rules analyse the detected events.
+5. Trust assessment is updated based on accumulated evidence.
+6. Explainable results are displayed through the extension dashboard.
 
-## Project Status
+**Architecture Diagram:** Add your actual project architecture diagram here.
 
-Browser-based monitoring prototype under development and evaluation.
+## Output
 
-## Disclaimer
+### Output 1 – Browser Extension Interface
 
-This project is developed for academic and cybersecurity research purposes. Behavioral indicators are not definitive proof of malicious activity.
+The user accesses the browser extension to view its monitoring and trust-assessment features.
 
-## Repository Contents
+### Output 2 – Webpage Behaviour Monitoring
 
-Project source code, documentation, diagrams, test cases, and research materials will be added as development progresses.
+The extension monitors selected webpage activities and records detected behavioural indicators.
+
+### Output 3 – Trust Assessment
+
+The system evaluates collected behavioural evidence and updates the webpage trust assessment according to its implemented rules.
+
+### Output 4 – Explainable Results
+
+The dashboard displays detected activities and human-readable explanations to help users understand the assessment.
+
+**Screenshots:** Add actual screenshots of your working browser extension and dashboard here.
+
+## Results and Impact
+
+The project demonstrates a behaviour-based approach to identifying potentially suspicious webpage activities. By combining behavioural monitoring, rule-based analysis, and explainable trust assessment, it helps users understand possible webpage security risks.
+
+The project aims to improve browser security awareness and provide transparent information about suspicious webpage behaviour.
+
+## Future Enhancements
+
+- Improve behavioural analysis techniques.
+- Explore machine learning methods for identifying changing webpage behaviour.
+- Enhance real-time monitoring and threat detection.
+- Improve the accuracy and explainability of trust assessments.
+
+## Articles Published / References
+
+1. A. L. Buczak and E. Guven, “A survey of data mining and machine learning methods for cyber security intrusion detection,” *IEEE Communications Surveys & Tutorials*, vol. 18, no. 2, pp. 1153–1176, 2016. DOI: [10.1109/COMST.2015.2494502](https://doi.org/10.1109/COMST.2015.2494502).
+
+2. G. Rjoub et al., “A survey on explainable artificial intelligence for cybersecurity,” *IEEE Transactions on Network and Service Management*, vol. 20, no. 4, pp. 5115–5140, 2023. DOI: [10.1109/TNSM.2023.3282740](https://doi.org/10.1109/TNSM.2023.3282740).
+
+3. M. A. Shyaa et al., “Evolving cybersecurity frontiers: A comprehensive survey on concept drift and feature dynamics aware machine and deep learning in intrusion detection systems,” *Engineering Applications of Artificial Intelligence*, vol. 137, Art. no. 109143, 2024. DOI: [10.1016/j.engappai.2024.109143](https://doi.org/10.1016/j.engappai.2024.109143).
