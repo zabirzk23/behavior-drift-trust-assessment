@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>TrustShield — Developer Dashboard</title>
+<link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="hdr">
+      <div class="hdr-brand">🛡 TrustShield <span>Developer Dashboard</span></div>
+      <div class="hdr-domain" id="domainTitle">—</div>
+    </header>
+
+    <section class="grid-top">
+      <div class="card score-card">
+        <div class="score-num" id="trustNum">--</div>
+        <div class="score-sub">Trust Score / 100</div>
+        <div class="risk-pill" id="riskPill">—</div>
+      </div>
+      <div class="card">
+        <h4>Score Breakdown</h4>
+        <div class="breakdown" id="breakdown"></div>
+      </div>
+      <div class="card">
+        <h4>Behavior Drift</h4>
+        <div class="drift-num" id="driftNum">--</div>
+        <div class="drift-band" id="driftBand">—</div>
+        <div class="drift-engine" id="driftEngine"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h4>Trust Score History</h4>
+      <canvas id="historyChart" width="1000" height="220"></canvas>
+    </section>
+
+    <section class="grid-two">
+      <div class="card">
+        <div class="card-head">
+          <h4>Findings</h4>
+          <div class="filters" id="severityFilters"></div>
+        </div>
+        <div id="findingsFull" class="findings-full"></div>
+      </div>
+      <div class="card">
+        <h4>What Changed? — Behavior vs. Baseline</h4>
+        <table class="table" id="changedTable"></table>
+        <h4 style="margin-top:20px">Recommendations</h4>
+        <ol id="recFull" class="rec-list"></ol>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h4>Scoring Configuration</h4>
+        <button id="saveConfigBtn" class="btn small">Save</button>
+      </div>
+      <div class="config-grid" id="configGrid"></div>
+      <p class="hint">Weights are re-normalized automatically and take effect on the next page analysis.</p>
+    </section>
+
+    <div class="actions">
+      <button id="exportBtn" class="btn primary">Export Full Report</button>
+      <button id="refreshBtn" class="btn">Refresh</button>
+    </div>
+  </div>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>

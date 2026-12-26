@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TrustShield</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon">🛡</span>
+        <span class="brand-name">TrustShield</span>
+      </div>
+      <div class="mode-toggle">
+        <button id="modeUser" class="mode-btn active">User</button>
+        <button id="modeDev" class="mode-btn">Developer</button>
+      </div>
+    </header>
+
+    <main id="content" class="content">
+      <div id="loadingState" class="state loading">
+        <div class="spinner"></div>
+        <p>Analyzing this site…</p>
+      </div>
+
+      <div id="emptyState" class="state empty" hidden>
+        <p>No analysis available yet for this page.</p>
+        <button id="runNowBtn" class="btn primary">Analyze Now</button>
+      </div>
+
+      <div id="resultState" class="state result" hidden>
+        <!-- USER MODE -->
+        <section id="userMode" class="mode-panel">
+          <div class="score-ring-wrap">
+            <svg viewBox="0 0 120 120" class="score-ring">
+              <circle cx="60" cy="60" r="52" class="ring-bg" />
+              <circle cx="60" cy="60" r="52" class="ring-fg" id="ringFg" />
+            </svg>
+            <div class="score-ring-label">
+              <div id="trustScoreBig" class="score-num">--</div>
+              <div class="score-den">/ 100</div>
+            </div>
+          </div>
+          <div id="riskBadge" class="risk-badge">…</div>
+          <div id="domainLabel" class="domain-label"></div>
+
+          <div class="drift-row">
+            <span>Behavior Drift</span>
+            <strong id="driftPct">--</strong>
+          </div>
+
+          <div class="bars">
+            <div class="bar-row">
+              <span>Security</span>
+              <div class="bar"><div class="bar-fill" id="barSecurity"></div></div>
+              <em id="valSecurity">--</em>
+            </div>
+            <div class="bar-row">
+              <span>Privacy</span>
+              <div class="bar"><div class="bar-fill" id="barPrivacy"></div></div>
+              <em id="valPrivacy">--</em>
+            </div>
+            <div class="bar-row">
+              <span>Behavior</span>
+              <div class="bar"><div class="bar-fill" id="barBehavior"></div></div>
+              <em id="valBehavior">--</em>
+            </div>
+            <div class="bar-row">
+              <span>Reputation</span>
+              <div class="bar"><div class="bar-fill" id="barIntel"></div></div>
+              <em id="valIntel">--</em>
+            </div>
+          </div>
+
+          <div id="concernBanner" class="concern-banner"></div>
+
+          <div class="action-row">
+            <button id="viewAnalysisBtn" class="btn">View Analysis</button>
+            <button id="whatChangedBtn" class="btn">What Changed?</button>
+            <button id="reportBtn" class="btn primary">Generate Report</button>
+          </div>
+        </section>
+
+        <!-- DEVELOPER MODE -->
+        <section id="devMode" class="mode-panel" hidden>
+          <div class="dev-header">
+            <div>
+              <div class="dev-trust">Trust Score: <strong id="devTrust">--</strong>/100</div>
+              <div class="dev-risk">Risk: <strong id="devRisk">--</strong></div>
+              <div class="dev-drift">Behavior Drift: <strong id="devDrift">--</strong></div>
+            </div>
+            <button id="openDashboardBtn" class="btn small">Open Full Dashboard ↗</button>
+          </div>
+
+          <h3 class="section-title">Findings</h3>
+          <div id="findingsList" class="findings-list"></div>
+
+          <h3 class="section-title">Behavior Snapshot</h3>
+          <table class="dev-table" id="behaviorTable"></table>
+
+          <h3 class="section-title">Recommendations</h3>
+          <ol id="devRecommendations" class="dev-list"></ol>
+        </section>
+      </div>
+
+      <!-- WHAT CHANGED overlay -->
+      <div id="changedOverlay" class="overlay" hidden>
+        <div class="overlay-card">
+          <div class="overlay-head">
+            <h3>What Changed?</h3>
+            <button id="closeChangedBtn" class="btn small">✕</button>
+          </div>
+          <div id="changedBody"></div>
+          <p class="changed-note" id="changedNote"></p>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <span id="lastUpdated"></span>
+    </footer>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

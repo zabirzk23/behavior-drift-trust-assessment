@@ -1,0 +1,54 @@
+{
+  "description": "Local/mock demo dataset for B.Tech presentation. Each profile is a rolling baseline history plus a 'current' snapshot engineered to land in a specific drift band. Domains are fictional demo hosts, not real websites.",
+  "profiles": [
+    {
+      "name": "Normal behavior",
+      "domain": "demo-normal.trustshield.local",
+      "expectedBand": "Normal",
+      "history": [
+        { "requestCount": 38, "externalDomainCount": 5, "scriptCount": 14, "thirdPartyScriptCount": 4, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 35 },
+        { "requestCount": 41, "externalDomainCount": 6, "scriptCount": 15, "thirdPartyScriptCount": 5, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 37 },
+        { "requestCount": 40, "externalDomainCount": 6, "scriptCount": 15, "thirdPartyScriptCount": 4, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 36 },
+        { "requestCount": 39, "externalDomainCount": 5, "scriptCount": 14, "thirdPartyScriptCount": 5, "redirectCount": 0, "trackerCount": 2, "uniqueResourceCount": 35 }
+      ],
+      "current": { "requestCount": 42, "externalDomainCount": 6, "scriptCount": 16, "thirdPartyScriptCount": 5, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 38 }
+    },
+    {
+      "name": "Low drift",
+      "domain": "demo-lowdrift.trustshield.local",
+      "expectedBand": "Low Drift",
+      "history": [
+        { "requestCount": 40, "externalDomainCount": 6, "scriptCount": 15, "thirdPartyScriptCount": 5, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 36 },
+        { "requestCount": 39, "externalDomainCount": 6, "scriptCount": 14, "thirdPartyScriptCount": 4, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 35 },
+        { "requestCount": 41, "externalDomainCount": 5, "scriptCount": 15, "thirdPartyScriptCount": 5, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 37 },
+        { "requestCount": 40, "externalDomainCount": 6, "scriptCount": 15, "thirdPartyScriptCount": 4, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 36 }
+      ],
+      "current": { "requestCount": 52, "externalDomainCount": 8, "scriptCount": 18, "thirdPartyScriptCount": 7, "redirectCount": 2, "trackerCount": 3, "uniqueResourceCount": 44 }
+    },
+    {
+      "name": "Moderate drift",
+      "domain": "demo-moderatedrift.trustshield.local",
+      "expectedBand": "Moderate Drift",
+      "history": [
+        { "requestCount": 40, "externalDomainCount": 6, "scriptCount": 15, "thirdPartyScriptCount": 5, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 36 },
+        { "requestCount": 39, "externalDomainCount": 6, "scriptCount": 14, "thirdPartyScriptCount": 4, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 35 },
+        { "requestCount": 41, "externalDomainCount": 5, "scriptCount": 15, "thirdPartyScriptCount": 5, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 37 },
+        { "requestCount": 40, "externalDomainCount": 6, "scriptCount": 15, "thirdPartyScriptCount": 4, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 36 }
+      ],
+      "current": { "requestCount": 75, "externalDomainCount": 13, "scriptCount": 27, "thirdPartyScriptCount": 12, "redirectCount": 4, "trackerCount": 5, "uniqueResourceCount": 66 }
+    },
+    {
+      "name": "Severe drift",
+      "domain": "demo-severedrift.trustshield.local",
+      "expectedBand": "Severe Drift",
+      "history": [
+        { "requestCount": 40, "externalDomainCount": 6, "scriptCount": 15, "thirdPartyScriptCount": 5, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 36 },
+        { "requestCount": 39, "externalDomainCount": 6, "scriptCount": 14, "thirdPartyScriptCount": 4, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 35 },
+        { "requestCount": 41, "externalDomainCount": 5, "scriptCount": 15, "thirdPartyScriptCount": 5, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 37 },
+        { "requestCount": 40, "externalDomainCount": 6, "scriptCount": 15, "thirdPartyScriptCount": 4, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 36 },
+        { "requestCount": 42, "externalDomainCount": 6, "scriptCount": 16, "thirdPartyScriptCount": 5, "redirectCount": 1, "trackerCount": 2, "uniqueResourceCount": 38 }
+      ],
+      "current": { "requestCount": 168, "externalDomainCount": 34, "scriptCount": 61, "thirdPartyScriptCount": 40, "redirectCount": 9, "trackerCount": 14, "uniqueResourceCount": 140 }
+    }
+  ]
+}
