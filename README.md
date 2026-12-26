@@ -54,15 +54,24 @@ The system follows a behaviour-monitoring and trust-assessment workflow:
 
 The user accesses the browser extension to view its monitoring and trust-assessment features.
 
+<img width="680" height="666" alt="image" src="https://github.com/user-attachments/assets/fe93d1b0-b95a-4263-8c96-aeed253d611f" />
+
+
 ### Output 2 – Webpage Behaviour Monitoring
 
 The extension monitors selected webpage activities and records detected behavioural indicators.
+<img width="1208" height="579" alt="image" src="https://github.com/user-attachments/assets/660dcf30-a254-403d-b35b-f9894f895f3b" />
+
 
 ### Output 3 – Trust Assessment
 
 The system evaluates collected behavioural evidence and updates the webpage trust assessment according to its implemented rules.
 
+<img width="1170" height="507" alt="image" src="https://github.com/user-attachments/assets/2e3a98db-e9a1-4240-9083-e7746fec10a7" />
+
 ### Output 4 – Explainable Results
+<img width="942" height="617" alt="image" src="https://github.com/user-attachments/assets/1bebee58-4677-4b97-999b-f131e4dcccc2" />
+
 
 The dashboard displays detected activities and human-readable explanations to help users understand the assessment.
 
